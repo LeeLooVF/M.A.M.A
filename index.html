@@ -4,6 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mamie aux mains d'argent | Créations Artisanales & Découpe Laser Sur-Mesure</title>
+    <!-- Open Graph / Aperçu au partage (Facebook, Messenger, WhatsApp) -->
+    <meta name="description" content="Créations artisanales personnalisées en bois, découpe & gravure laser, plateaux de Noël, planches apéro et cadeaux de naissance fait main par Mamie aux mains d'argent.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Mamie aux mains d'argent">
+    <meta property="og:title" content="Mamie aux mains d'argent | Créations Artisanales & Découpe Laser Sur-Mesure">
+    <meta property="og:description" content="Découvrez nos créations artisanales personnalisées en bois : plateaux du Père Noël, planches apéro gravées, peluches de naissance et cadeaux sur-mesure.">
+    <meta property="og:image" content="https://drive.google.com/thumbnail?id=1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT&sz=w1200">
+    <meta property="og:url" content="https://m-a-m-a.pages.dev/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mamie aux mains d'argent | Créations Artisanales Sur-Mesure">
+    <meta name="twitter:description" content="Gravure laser sur bois, plateaux de fêtes, planches apéro et cadeaux personnalisés fait main.">
+    <meta name="twitter:image" content="https://drive.google.com/thumbnail?id=1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT&sz=w1200">
     
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -74,6 +87,7 @@
         /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
+            height: 6px;
         }
         ::-webkit-scrollbar-track {
             background: #110c0a;
@@ -151,41 +165,6 @@
             transform: translateY(0);
         }
 
-        /* Laser Engraving Text Effect */
-        .engraved-text {
-            color: #2b180a;
-            text-shadow: 
-                0px 1px 1px rgba(255, 255, 255, 0.35),
-                0px -1px 1px rgba(0, 0, 0, 0.7);
-            transition: all 0.25s ease;
-        }
-
-        .wood-plaque {
-            background: 
-                linear-gradient(135deg, rgba(212, 159, 108, 0.92), rgba(168, 110, 62, 0.95)),
-                repeating-linear-gradient(90deg, rgba(60, 30, 10, 0.06) 0px, rgba(60, 30, 10, 0.06) 3px, transparent 3px, transparent 12px);
-            box-shadow: 
-                inset 0 2px 6px rgba(255,255,255,0.35),
-                inset 0 -6px 12px rgba(45, 20, 5, 0.6),
-                0 20px 40px rgba(0,0,0,0.6);
-        }
-
-        .led-plaque {
-            background: rgba(15, 23, 42, 0.85);
-            border: 2px solid rgba(56, 189, 248, 0.5);
-            box-shadow: 
-                0 0 35px var(--led-color, #38bdf8),
-                inset 0 0 25px var(--led-color, #38bdf8);
-        }
-
-        .led-engraved {
-            color: #ffffff;
-            text-shadow: 
-                0 0 10px var(--led-color, #38bdf8),
-                0 0 20px var(--led-color, #38bdf8),
-                0 0 35px var(--led-color, #38bdf8);
-        }
-
         /* Infinite Marquee */
         @keyframes marquee {
             0% { transform: translateX(0%); }
@@ -237,13 +216,13 @@
     <!-- Navigation Header -->
     <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-8">
         <div class="max-w-7xl mx-auto rounded-2xl bg-wood-900/75 backdrop-blur-xl border border-wood-300/15 px-5 py-3 shadow-2xl flex items-center justify-between">
-            <!-- Brand Logo (Real Logo from raspy-hall-6b8b) -->
+            <!-- Brand Logo (depuis le dossier Google Drive) -->
             <a href="#accueil" class="flex items-center gap-3.5 group">
                 <div class="relative w-12 h-12 rounded-full overflow-hidden border-2 border-wood-300/50 shadow-lg group-hover:scale-105 transition-transform bg-wood-800 flex items-center justify-center">
-                    <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/LogoMAMA.png" 
+                    <img src="https://drive.google.com/thumbnail?id=1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT&sz=w400" 
                          alt="Logo Mamie aux mains d'argent" 
                          class="w-full h-full object-cover"
-                         onerror="this.src='https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=200&q=80'">
+                         onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT=w400'">
                 </div>
                 <div>
                     <span class="font-serif text-xl sm:text-2xl font-bold tracking-wide text-shimmer block leading-none">
@@ -259,10 +238,9 @@
             <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-wood-100/85">
                 <a href="#accueil" class="hover:text-wood-300 transition-colors py-1">Accueil</a>
                 <a href="#realisations" class="hover:text-wood-300 transition-colors py-1 flex items-center gap-1.5">
-                    <span>Mes 12 Réalisations</span>
-                    <span class="px-1.5 py-0.5 text-[10px] rounded-full bg-wood-500/30 text-wood-200 border border-wood-400/30">Photos Réelles</span>
+                    <span>Mes Produits</span>
+                    <span id="nav-count-badge" class="px-1.5 py-0.5 text-[10px] rounded-full bg-wood-500/30 text-wood-200 border border-wood-400/30">Catalogue</span>
                 </a>
-                <a href="#atelier-live" class="hover:text-wood-300 transition-colors py-1">Simulateur Sur-Mesure</a>
                 <a href="#a-propos" class="hover:text-wood-300 transition-colors py-1">Savoir-Faire</a>
                 <a href="#contact" class="hover:text-wood-300 transition-colors py-1">Contact</a>
             </nav>
@@ -286,7 +264,7 @@
             </div>
 
             <!-- Mobile Menu Trigger -->
-            <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-xl bg-wood-800/80 border border-wood-300/20 flex items-center justify-center text-wood-200">
+            <button id="mobile-menu-btn" class="lg:hidden w-10 h-10 rounded-xl bg-wood-800/80 border border-wood-300/20 flex items-center justify-center text-wood-200" aria-label="Menu">
                 <i class="fa-solid fa-bars text-lg"></i>
             </button>
         </div>
@@ -294,8 +272,7 @@
         <!-- Mobile Menu Dropdown -->
         <div id="mobile-menu" class="hidden lg:hidden max-w-7xl mx-auto mt-2 rounded-2xl bg-wood-900/95 backdrop-blur-xl border border-wood-300/20 p-5 shadow-2xl flex-col gap-4">
             <a href="#accueil" class="mobile-link block py-2 text-wood-100 hover:text-wood-300 border-b border-wood-800">Accueil</a>
-            <a href="#realisations" class="mobile-link block py-2 text-wood-100 hover:text-wood-300 border-b border-wood-800">Mes Réalisations (Galerie)</a>
-            <a href="#atelier-live" class="mobile-link block py-2 text-wood-100 hover:text-wood-300 border-b border-wood-800">Simulateur de Gravure</a>
+            <a href="#realisations" class="mobile-link block py-2 text-wood-100 hover:text-wood-300 border-b border-wood-800">Mes Produits (Galerie)</a>
             <a href="#a-propos" class="mobile-link block py-2 text-wood-100 hover:text-wood-300 border-b border-wood-800">À Propos</a>
             <a href="#contact" class="mobile-link block py-2 text-wood-100 hover:text-wood-300">Contact & Réseaux</a>
             <div class="pt-2 flex gap-3">
@@ -328,18 +305,18 @@
                     </h1>
 
                     <p class="text-wood-200/85 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
-                        Bienvenue dans l'univers de <strong class="text-wood-200 font-semibold">Mamie aux mains d'argent</strong>. Découvrez un atelier chaleureux où le bois, les luminaires LED et les décorations personnalisées prennent vie selon vos envies et vos fêtes.
+                        Bienvenue dans l'univers de <strong class="text-wood-200 font-semibold">Mamie aux mains d'argent</strong>. Découvrez un atelier chaleureux où le bois, les décorations de fêtes et les objets personnalisés prennent vie selon vos envies.
                     </p>
 
                     <!-- Action Buttons -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
                         <a href="#realisations" class="group relative inline-flex items-center gap-3 px-8 py-4 rounded-full bg-gradient-to-r from-wood-500 via-wood-400 to-amber-300 text-wood-950 font-bold text-base shadow-xl shadow-wood-500/25 hover:scale-105 transition-all duration-300">
-                            <span>Découvrir mes 12 créations</span>
+                            <span>Découvrir mes produits</span>
                             <i class="fa-solid fa-arrow-down group-hover:translate-y-1 transition-transform"></i>
                         </a>
-                        <a href="#atelier-live" class="inline-flex items-center gap-3 px-7 py-4 rounded-full bg-wood-900/90 hover:bg-wood-800 text-wood-100 border border-wood-300/30 font-medium text-base transition-all hover:border-wood-300">
-                            <i class="fa-solid fa-wand-Sparkles text-amber-400"></i>
-                            <span>Tester votre gravure en direct</span>
+                        <a href="#contact" class="inline-flex items-center gap-3 px-7 py-4 rounded-full bg-wood-900/90 hover:bg-wood-800 text-wood-100 border border-wood-300/30 font-medium text-base transition-all hover:border-wood-300">
+                            <i class="fa-solid fa-comments text-amber-400"></i>
+                            <span>Demander un projet sur-mesure</span>
                         </a>
                     </div>
 
@@ -360,36 +337,43 @@
                     </div>
                 </div>
 
-                <!-- Right Column: Interactive Showcase with REAL Logo & Floating Real Photos -->
+                <!-- Right Column: Interactive Showcase with Logo & Floating Real Drive Photos -->
                 <div class="lg:col-span-5 relative flex justify-center">
                     <div class="relative w-72 sm:w-96 aspect-square flex items-center justify-center">
                         <!-- Animated Rotating Halo -->
                         <div class="absolute inset-0 rounded-full border border-dashed border-wood-400/30 animate-[spin_40s_linear_infinite]"></div>
                         <div class="absolute inset-6 rounded-full border border-wood-300/20 animate-[spin_25s_linear_infinite_reverse]"></div>
 
-                        <!-- Main Logo Medallion -->
+                        <!-- Main Logo Medallion (depuis Google Drive) -->
                         <div class="relative z-20 w-56 sm:w-64 aspect-square rounded-full p-2 bg-gradient-to-b from-wood-300 via-wood-500 to-wood-800 shadow-[0_0_70px_rgba(200,133,74,0.45)] animate-float">
-                            <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/LogoMAMA.png" 
+                            <img src="https://drive.google.com/thumbnail?id=1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT&sz=w600" 
+                                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT=w600'"
                                  alt="Mamie aux mains d'argent" 
                                  class="w-full h-full object-cover rounded-full border-4 border-wood-950">
                         </div>
 
-                        <!-- Floating Real Creation Preview 1 -->
+                        <!-- Floating Real Creation Preview 1 (Plateau du Père Noël) -->
                         <a href="#realisations" class="absolute -top-4 -left-4 sm:-left-8 z-30 w-28 sm:w-32 p-1.5 rounded-2xl bg-wood-900/90 backdrop-blur-md border border-wood-300/30 shadow-2xl hover:scale-110 transition-transform">
-                            <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/IMAGES006.jpg" alt="Lampe LED Stade Toulousain" class="w-full h-20 sm:h-24 object-cover rounded-xl">
-                            <p class="text-[10px] font-semibold text-center text-wood-200 mt-1 truncate">Luminaires LED</p>
+                            <img src="https://drive.google.com/thumbnail?id=1XC2QNkl5mrvE0HrEAPokQHVSbcAoqH2n&sz=w600"
+                                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1XC2QNkl5mrvE0HrEAPokQHVSbcAoqH2n=w600'"
+                                 alt="Plateau du Père Noël" class="w-full h-20 sm:h-24 object-cover rounded-xl">
+                            <p class="text-[10px] font-semibold text-center text-wood-200 mt-1 truncate">Plateaux Noël</p>
                         </a>
 
-                        <!-- Floating Real Creation Preview 2 -->
+                        <!-- Floating Real Creation Preview 2 (Planche à Raclette) -->
                         <a href="#realisations" class="absolute -bottom-4 -right-2 sm:-right-6 z-30 w-28 sm:w-32 p-1.5 rounded-2xl bg-wood-900/90 backdrop-blur-md border border-wood-300/30 shadow-2xl hover:scale-110 transition-transform">
-                            <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/IMAGES009.jpg" alt="Planche à Raclette" class="w-full h-20 sm:h-24 object-cover rounded-xl">
+                            <img src="https://drive.google.com/thumbnail?id=1eQS1F7TCIv0kEuyV2OG3M-5lZX5IJBAa&sz=w600"
+                                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1eQS1F7TCIv0kEuyV2OG3M-5lZX5IJBAa=w600'"
+                                 alt="Planche à Raclette Gravée" class="w-full h-20 sm:h-24 object-cover rounded-xl">
                             <p class="text-[10px] font-semibold text-center text-wood-200 mt-1 truncate">Planches Gravées</p>
                         </a>
 
-                        <!-- Floating Real Creation Preview 3 -->
+                        <!-- Floating Real Creation Preview 3 (Peluche Lapin de Naissance) -->
                         <a href="#realisations" class="absolute top-1/2 -right-6 sm:-right-12 -translate-y-1/2 z-30 w-24 sm:w-28 p-1.5 rounded-2xl bg-wood-900/90 backdrop-blur-md border border-wood-300/30 shadow-2xl hover:scale-110 transition-transform">
-                            <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/IMAGES002.jpg" alt="Boîtes de Pâques" class="w-full h-16 sm:h-20 object-cover rounded-xl">
-                            <p class="text-[10px] font-semibold text-center text-wood-200 mt-1 truncate">Fêtes & Bois</p>
+                            <img src="https://drive.google.com/thumbnail?id=1fRU4Ee_SZ_RvdeN3_-nsx4axu8Ik0qNG&sz=w600"
+                                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1fRU4Ee_SZ_RvdeN3_-nsx4axu8Ik0qNG=w600'"
+                                 alt="Peluche Lapin de Naissance" class="w-full h-16 sm:h-20 object-cover rounded-xl">
+                            <p class="text-[10px] font-semibold text-center text-wood-200 mt-1 truncate">Naissance</p>
                         </a>
                     </div>
                 </div>
@@ -402,20 +386,20 @@
     <div class="py-5 bg-wood-900/90 border-y border-wood-300/15 overflow-hidden relative z-10">
         <div class="animate-marquee flex items-center gap-10 text-sm uppercase tracking-[0.2em] text-wood-300/90 font-medium">
             <span><i class="fa-solid fa-star text-amber-400 mr-3"></i>Découpe Laser de Précision</span>
-            <span><i class="fa-solid fa-lightbulb text-amber-400 mr-3"></i>Lampes LED Personnalisées</span>
-            <span><i class="fa-solid fa-Cheese text-amber-400 mr-3"></i>Planches Apéro & Raclette Gravées</span>
-            <span><i class="fa-solid fa-gift text-amber-400 mr-3"></i>Cadeaux Fêtes des Grands-Mères & Noël</span>
+            <span><i class="fa-solid fa-snowflake text-amber-400 mr-3"></i>Plateaux du Père Noël & Kits Créatifs</span>
+            <span><i class="fa-solid fa-cheese text-amber-400 mr-3"></i>Planches Apéro, Raclette & Décapsuleurs</span>
+            <span><i class="fa-solid fa-gift text-amber-400 mr-3"></i>Peluches de Naissance & Marque-Pages Bois</span>
             <span><i class="fa-solid fa-heart text-amber-400 mr-3"></i>Fait Main avec Amour</span>
             <!-- Duplicate for seamless loop -->
             <span><i class="fa-solid fa-star text-amber-400 mr-3"></i>Découpe Laser de Précision</span>
-            <span><i class="fa-solid fa-lightbulb text-amber-400 mr-3"></i>Lampes LED Personnalisées</span>
-            <span><i class="fa-solid fa-Cheese text-amber-400 mr-3"></i>Planches Apéro & Raclette Gravées</span>
-            <span><i class="fa-solid fa-gift text-amber-400 mr-3"></i>Cadeaux Fêtes des Grands-Mères & Noël</span>
+            <span><i class="fa-solid fa-snowflake text-amber-400 mr-3"></i>Plateaux du Père Noël & Kits Créatifs</span>
+            <span><i class="fa-solid fa-cheese text-amber-400 mr-3"></i>Planches Apéro, Raclette & Décapsuleurs</span>
+            <span><i class="fa-solid fa-gift text-amber-400 mr-3"></i>Peluches de Naissance & Marque-Pages Bois</span>
             <span><i class="fa-solid fa-heart text-amber-400 mr-3"></i>Fait Main avec Amour</span>
         </div>
     </div>
 
-    <!-- REAL PORTFOLIO GALLERY SECTION (ALL 12 ORIGINAL PHOTOS) -->
+    <!-- PORTFOLIO GALLERY SECTION -->
     <section id="realisations" class="py-24 relative z-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-8">
             
@@ -423,143 +407,40 @@
             <div class="text-center max-w-3xl mx-auto mb-14 reveal-up">
                 <span class="text-xs uppercase tracking-[0.25em] text-wood-400 font-semibold block mb-2">Catalogue Officiel</span>
                 <h2 class="font-serif text-4xl sm:text-5xl font-bold text-wood-50 mb-4">
-                    Mes Réalisations Artisanales
+                    Nos Produits Artisanaux
                 </h2>
                 <div class="w-24 h-1 bg-gradient-to-r from-transparent via-wood-400 to-transparent mx-auto mb-5"></div>
                 <p class="text-wood-200/80 text-base sm:text-lg">
-                    Chaque pièce est fabriquée artisanalement avec soin, amour et passion. Cliquez sur une création pour l'observer en grand ou commander un modèle similaire personnalisé.
+                    Chaque pièce est fabriquée artisanalement avec soin, amour et passion. Cliquez sur un produit pour voir ses différentes photos, variantes ou commander un modèle personnalisé.
                 </p>
             </div>
 
-            <!-- Interactive Category Filters -->
+            <!-- Interactive Category Filters (Counts updated dynamically via JS) -->
             <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12 reveal-up" id="filter-buttons">
                 <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-gradient-to-r from-wood-500 to-wood-400 text-wood-950 shadow-lg">
-                    Toutes les créations (12)
+                    Tous les produits (<span data-count="all">0</span>)
                 </button>
-                <button data-filter="fetes" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
-                    🎄 Noël & Pâques (4)
+                <button data-filter="noel" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
+                    🎄 Magie de Noël (<span data-count="noel">0</span>)
                 </button>
-                <button data-filter="luminaire" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
-                    💡 Lampes LED (2)
+                <button data-filter="planches" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
+                    🧀 Planches & Apéro (<span data-count="planches">0</span>)
                 </button>
-                <button data-filter="gourmand" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
-                    🧀 Planches Raclette & Apéro (2)
-                </button>
-                <button data-filter="cadeaux" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
-                    🌹 Déco, Roses & Cadeaux (4)
+                <button data-filter="atelier" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-wood-900/80 text-wood-200 border border-wood-300/20 hover:border-wood-400">
+                    ✨ Cadeaux & Naissance (<span data-count="atelier">0</span>)
                 </button>
             </div>
 
-            <!-- Gallery Grid populated with your 12 real images -->
+            <!-- Gallery Grid populated dynamically -->
             <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-7">
-                <!-- Populated dynamically via JS below for instant filtering and lightbox -->
+                <!-- Populated dynamically via JS -->
             </div>
 
         </div>
     </section>
 
-    <!-- LIVE INTERACTIVE ENGRAVING SIMULATOR -->
-    <section id="atelier-live" class="py-24 relative z-10 bg-wood-900/60 border-y border-wood-300/15">
-        <div class="max-w-6xl mx-auto px-4 sm:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Left Controls -->
-                <div class="lg:col-span-6 space-y-6 reveal-up">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/15 border border-amber-400/30 text-amber-300 text-xs font-semibold">
-                        <i class="fa-solid fa-fire-flame-curved"></i>
-                        <span>Atelier Virtuel Interactif</span>
-                    </div>
-                    <h2 class="font-serif text-3xl sm:text-5xl font-bold leading-tight">
-                        Testez votre <span class="text-shimmer italic">personnalisation</span> en temps réel
-                    </h2>
-                    <p class="text-wood-200/80 text-sm sm:text-base">
-                        Que ce soit pour une planche à raclette, une rose en bois, une boule de Noël ou une veilleuse LED, visualisez un aperçu de votre futur message gravé avant de m'envoyer votre demande.
-                    </p>
-
-                    <!-- Simulator Controls -->
-                    <div class="space-y-4 pt-2">
-                        <div>
-                            <label class="block text-xs uppercase tracking-wider text-wood-300 mb-2 font-semibold">1. Choisissez le style de support</label>
-                            <div class="grid grid-cols-2 gap-3">
-                                <button type="button" id="mode-wood" class="py-3 px-4 rounded-xl bg-wood-500 text-wood-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all">
-                                    <i class="fa-solid fa-tree"></i>
-                                    <span>Gravure sur Bois</span>
-                                </button>
-                                <button type="button" id="mode-led" class="py-3 px-4 rounded-xl bg-wood-800 text-wood-200 border border-wood-300/20 font-semibold text-sm flex items-center justify-center gap-2 hover:border-sky-400 transition-all">
-                                    <i class="fa-regular fa-lightbulb"></i>
-                                    <span>Lampe LED Sculptée</span>
-                                </button>
-                            </div>
-                        </div>
-
-                        <div>
-                            <label for="sim-input" class="block text-xs uppercase tracking-wider text-wood-300 mb-2 font-semibold">2. Votre prénom ou texte à graver</label>
-                            <input type="text" id="sim-input" maxlength="28" value="Bonne Fête Mamie ♥" 
-                                   placeholder="Ex: Famille Martin, Joyeux Noël..."
-                                   class="w-full px-4 py-3.5 rounded-xl bg-wood-950/90 border border-wood-300/30 text-wood-100 focus:outline-none focus:border-amber-400 transition-colors text-base">
-                        </div>
-
-                        <div class="grid grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-xs uppercase tracking-wider text-wood-300 mb-2 font-semibold">3. Ornement</label>
-                                <select id="sim-icon" class="w-full px-3.5 py-3 rounded-xl bg-wood-950/90 border border-wood-300/30 text-wood-100 text-sm focus:outline-none focus:border-amber-400">
-                                    <option value="fa-heart">♥ Cœur Tendresse</option>
-                                    <option value="fa-snowflake">❄ Flocon de Noël</option>
-                                    <option value="fa-trophy">🏆 Club Sportif (OM / Rugby)</option>
-                                    <option value="fa-wine-glass">🍷 Apéro & Raclette</option>
-                                    <option value="fa-paw">🦊 Renard / Nature</option>
-                                    <option value="fa-crown">👑 Couronne Royale</option>
-                                </select>
-                            </div>
-
-                            <div id="led-color-picker" class="opacity-40 pointer-events-none transition-opacity">
-                                <label class="block text-xs uppercase tracking-wider text-wood-300 mb-2 font-semibold">Couleur LED</label>
-                                <div class="flex items-center gap-2 pt-1.5">
-                                    <button type="button" data-led="#38bdf8" class="led-color-btn w-8 h-8 rounded-full bg-sky-400 ring-2 ring-white scale-110 transition-transform" title="Bleu OM"></button>
-                                    <button type="button" data-led="#ef4444" class="led-color-btn w-8 h-8 rounded-full bg-red-500 transition-transform" title="Rouge Stade Toulousain"></button>
-                                    <button type="button" data-led="#f59e0b" class="led-color-btn w-8 h-8 rounded-full bg-amber-500 transition-transform" title="Blanc Chaud / Or"></button>
-                                    <button type="button" data-led="#ec4899" class="led-color-btn w-8 h-8 rounded-full bg-pink-500 transition-transform" title="Rose Pailleté"></button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right Live Preview Board -->
-                <div class="lg:col-span-6 reveal-up">
-                    <div id="preview-board" class="wood-plaque rounded-3xl p-8 sm:p-12 min-h-[340px] flex flex-col items-center justify-center text-center relative overflow-hidden transition-all duration-500 border-4 border-wood-700/60">
-                        <!-- Corner Rivets / Wood Details -->
-                        <div class="w-3 h-3 rounded-full bg-wood-950/50 absolute top-5 left-5"></div>
-                        <div class="w-3 h-3 rounded-full bg-wood-950/50 absolute top-5 right-5"></div>
-                        <div class="w-3 h-3 rounded-full bg-wood-950/50 absolute bottom-5 left-5"></div>
-                        <div class="w-3 h-3 rounded-full bg-wood-950/50 absolute bottom-5 right-5"></div>
-
-                        <!-- Decorative Top Flourish -->
-                        <div id="preview-icon-wrap" class="text-4xl sm:text-5xl mb-4 engraved-text transition-all">
-                            <i id="preview-icon" class="fa-solid fa-heart"></i>
-                        </div>
-
-                        <!-- Live Engraved Text -->
-                        <div id="preview-text" class="font-script text-4xl sm:text-6xl font-bold engraved-text break-words max-w-full px-4 leading-tight">
-                            Bonne Fête Mamie ♥
-                        </div>
-
-                        <!-- Subtitle Stamp -->
-                        <div id="preview-sub" class="mt-6 text-xs uppercase tracking-[0.3em] engraved-text font-semibold opacity-80">
-                            ★ Fait main par Mamie aux mains d'argent ★
-                        </div>
-                    </div>
-                    <p class="text-center text-xs text-wood-300/70 mt-3">
-                        <i class="fa-solid fa-circle-info mr-1"></i> Aperçu indicatif — Chaque création est dessinée sur-mesure selon votre demande.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- SAVOIR-FAIRE & PASSION (ABOUT SECTION WITH ORIGINAL TEXT) -->
-    <section id="a-propos" class="py-24 relative z-10">
+    <!-- SAVOIR-FAIRE & PASSION (ABOUT SECTION) -->
+    <section id="a-propos" class="py-24 relative z-10 bg-wood-900/40 border-y border-wood-300/10">
         <div class="max-w-6xl mx-auto px-4 sm:px-8">
             <div class="rounded-3xl bg-gradient-to-br from-wood-900/95 via-wood-900/80 to-wood-800/60 border border-wood-300/20 p-8 sm:p-14 shadow-2xl reveal-up">
                 <div class="grid lg:grid-cols-12 gap-10 items-center">
@@ -567,7 +448,8 @@
                     <!-- Left: Authentic Brand Logo & Badge -->
                     <div class="lg:col-span-5 flex flex-col items-center text-center">
                         <div class="relative w-52 h-52 sm:w-64 sm:h-64 rounded-full p-2 bg-gradient-to-tr from-wood-500 via-amber-200 to-silver shadow-2xl">
-                            <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/LogoMAMA.png" 
+                            <img src="https://drive.google.com/thumbnail?id=1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT&sz=w600" 
+                                 onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT=w600'"
                                  alt="Mamie aux mains d'argent" 
                                  class="w-full h-full object-cover rounded-full">
                         </div>
@@ -577,7 +459,7 @@
                         </div>
                     </div>
 
-                    <!-- Right: Authentic Text from Site + Highlights -->
+                    <!-- Right: Authentic Text + Highlights -->
                     <div class="lg:col-span-7 space-y-5 text-center lg:text-left">
                         <span class="text-xs uppercase tracking-[0.25em] text-wood-400 font-semibold">L'âme de l'atelier</span>
                         <h2 class="font-serif text-3xl sm:text-5xl font-bold text-wood-50">
@@ -587,7 +469,7 @@
                             Bienvenue chez <strong class="text-amber-300 font-semibold">Mamie aux mains d'argent</strong> ! Passionnée par le travail artisanal, je façonne et personnalise chaque objet avec attention.
                         </p>
                         <p class="text-wood-200/80 text-base leading-relaxed">
-                            Chaque création est conçue pour apporter une touche chaleureuse à votre intérieur ou offrir un cadeau mémorable et unique à vos proches : gravure fine sur bois, découpe laser de précision, veilleuses LED aux couleurs de vos équipes préférées, paniers de fêtes ou textiles brodés.
+                            Chaque création est conçue pour apporter une touche chaleureuse à votre intérieur ou offrir un cadeau mémorable et unique à vos proches : gravure fine sur bois, découpe laser de précision, plateaux de fêtes, planches conviviales, peluches brodées et décorations personnalisées.
                         </p>
 
                         <!-- 3 Craft Pillars -->
@@ -595,17 +477,17 @@
                             <div class="p-4 rounded-2xl bg-wood-950/60 border border-wood-300/15">
                                 <i class="fa-solid fa-wand-magic-sparkles text-amber-400 text-xl mb-2"></i>
                                 <h4 class="font-bold text-sm text-wood-100">Sur-Mesure Total</h4>
-                                <p class="text-xs text-wood-300/75 mt-1">Prénoms, messages humoristiques ou logos de clubs.</p>
+                                <p class="text-xs text-wood-300/75 mt-1">Prénoms, messages personnalisés et motifs au choix.</p>
                             </div>
                             <div class="p-4 rounded-2xl bg-wood-950/60 border border-wood-300/15">
                                 <i class="fa-solid fa-tree text-amber-400 text-xl mb-2"></i>
                                 <h4 class="font-bold text-sm text-wood-100">Matériaux Nobles</h4>
-                                <p class="text-xs text-wood-300/75 mt-1">Bois chaleureux, finitions pailletées, éclairages LED doux.</p>
+                                <p class="text-xs text-wood-300/75 mt-1">Bois chaleureux, découpes fines et finitions soignées.</p>
                             </div>
                             <div class="p-4 rounded-2xl bg-wood-950/60 border border-wood-300/15">
                                 <i class="fa-solid fa-gift text-amber-400 text-xl mb-2"></i>
                                 <h4 class="font-bold text-sm text-wood-100">Toutes Occasions</h4>
-                                <p class="text-xs text-wood-300/75 mt-1">Noël, Pâques, Fête des Mamies, anniversaires & apéros.</p>
+                                <p class="text-xs text-wood-300/75 mt-1">Noël, naissances, anniversaires & soirées apéro.</p>
                             </div>
                         </div>
                     </div>
@@ -615,7 +497,7 @@
         </div>
     </section>
 
-    <!-- CONTACT & SOCIAL NETWORKS SECTION (REAL LINKS) -->
+    <!-- CONTACT & SOCIAL NETWORKS SECTION -->
     <section id="contact" class="py-24 relative z-10">
         <div class="max-w-4xl mx-auto px-4 sm:px-8 text-center reveal-up">
             <span class="text-xs uppercase tracking-[0.25em] text-wood-400 font-semibold block mb-2">Commande & Échange</span>
@@ -626,9 +508,24 @@
                 Envoyez-moi un message ou retrouvez-moi directement sur mes réseaux sociaux pour échanger sur votre projet personnalisé !
             </p>
 
-            <!-- Direct Social CTA Cards (With Exact Links Provided) -->
-            <div class="grid sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+            <!-- Direct Social CTA Cards -->
+            <div class="grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
                 
+                
+                <!-- WhatsApp Card -->
+                <a id="contact-whatsapp-link" href="#" target="_blank" rel="noopener noreferrer"
+                   class="craft-card group p-7 rounded-3xl bg-gradient-to-b from-wood-900 to-wood-950 border border-wood-300/25 hover:border-[#25D366] flex flex-col items-center text-center transition-all">
+                    <div class="w-16 h-16 rounded-2xl bg-[#25D366]/20 border border-[#25D366]/40 flex items-center justify-center text-3xl text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition-all mb-4 shadow-lg">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-wood-50 mb-1">Commander sur WhatsApp</h3>
+                    <p class="text-xs text-wood-300/80 mb-4">Échangez directement par message rapide pour personnaliser votre création.</p>
+                    <span class="mt-auto inline-flex items-center gap-2 text-sm font-bold text-[#25D366] group-hover:translate-x-1 transition-transform">
+                        <span>Ouvrir WhatsApp</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                    </span>
+                </a>
+
                 <!-- Facebook Card -->
                 <a href="https://www.facebook.com/profile.php?id=61582478623297" target="_blank" rel="noopener noreferrer"
                    class="craft-card group p-7 rounded-3xl bg-gradient-to-b from-wood-900 to-wood-950 border border-wood-300/25 hover:border-[#1877F2] flex flex-col items-center text-center transition-all">
@@ -644,7 +541,7 @@
                 </a>
 
                 <!-- Instagram Card -->
-                <a href="https://www.instagram.com/mamie_aux_mains_d_argent?fbclid=IwY2xjawUeNKJwZG9mBWV4dG4DYWVtAjEwAHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7IrL9Pr0r0qXUTDzxOB_ijj-ocXY1_aBNQELoDSKkWNqoLe2oBM_oy0NtvEQ_aem_LnaUgzFyvDPM1Qhbtlc5oA" target="_blank" rel="noopener noreferrer"
+                <a href="https://www.instagram.com/mamie_aux_mains_d_argent" target="_blank" rel="noopener noreferrer"
                    class="craft-card group p-7 rounded-3xl bg-gradient-to-b from-wood-900 to-wood-950 border border-wood-300/25 hover:border-pink-500 flex flex-col items-center text-center transition-all">
                     <div class="w-16 h-16 rounded-2xl bg-pink-500/20 border border-pink-500/40 flex items-center justify-center text-3xl text-pink-400 group-hover:bg-gradient-to-tr group-hover:from-amber-500 group-hover:via-pink-500 group-hover:to-purple-600 group-hover:text-white transition-all mb-4 shadow-lg">
                         <i class="fa-brands fa-instagram"></i>
@@ -665,193 +562,524 @@
     <footer class="py-12 bg-wood-950 border-t border-wood-300/15 relative z-10 text-center">
         <div class="max-w-7xl mx-auto px-4 sm:px-8 flex flex-col items-center">
             <div class="flex items-center gap-3 mb-3">
-                <img src="https://raspy-hall-6b8b.jo6669992.workers.dev/LogoMAMA.png" alt="Logo Mamie aux mains d'argent" class="w-10 h-10 rounded-full border border-wood-400/40">
+                <img src="https://drive.google.com/thumbnail?id=1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT&sz=w200"
+                     onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/d/1sgwEKzQKT9bMET5XmKCXpXxP90KLb7mT=w200'"
+                     alt="Logo Mamie aux mains d'argent" class="w-10 h-10 rounded-full border border-wood-400/40 object-cover">
                 <span class="font-serif text-2xl font-bold text-shimmer">Mamie aux mains d'argent</span>
             </div>
             <p class="text-wood-300/75 text-sm max-w-md mb-6">
-                Créations artisanales personnalisées en bois, décorations de fêtes et luminaires.
+                Créations artisanales personnalisées en bois, décorations de fêtes, naissances et gravure laser.
             </p>
             <div class="flex items-center gap-4 mb-6">
-                <a href="https://www.instagram.com/mamie_aux_mains_d_argent?fbclid=IwY2xjawUeNKJwZG9mBWV4dG4DYWVtAjEwAHNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR7IrL9Pr0r0qXUTDzxOB_ijj-ocXY1_aBNQELoDSKkWNqoLe2oBM_oy0NtvEQ_aem_LnaUgzFyvDPM1Qhbtlc5oA" target="_blank" rel="noopener noreferrer"
-                   class="w-10 h-10 rounded-full bg-wood-900 border border-wood-300/20 flex items-center justify-center text-wood-200 hover:text-pink-400 hover:border-pink-400 transition-colors">
+                <a href="https://www.instagram.com/mamie_aux_mains_d_argent" target="_blank" rel="noopener noreferrer"
+                   class="w-10 h-10 rounded-full bg-wood-900 border border-wood-300/20 flex items-center justify-center text-wood-200 hover:text-pink-400 hover:border-pink-400 transition-colors"
+                   aria-label="Instagram">
                     <i class="fa-brands fa-instagram"></i>
                 </a>
                 <a href="https://www.facebook.com/profile.php?id=61582478623297" target="_blank" rel="noopener noreferrer"
-                   class="w-10 h-10 rounded-full bg-wood-900 border border-wood-300/20 flex items-center justify-center text-wood-200 hover:text-[#1877F2] hover:border-[#1877F2] transition-colors">
+                   class="w-10 h-10 rounded-full bg-wood-900 border border-wood-300/20 flex items-center justify-center text-wood-200 hover:text-[#1877F2] hover:border-[#1877F2] transition-colors"
+                   aria-label="Facebook">
                     <i class="fa-brands fa-facebook-f"></i>
                 </a>
             </div>
-            <div class="text-xs text-wood-400/60">
-                © 2026 Mamie aux mains d'argent - Tous droits réservés.
+            <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-wood-400/70">
+                <span>© 2026 Mamie aux mains d'argent - Tous droits réservés.</span>
+                <span class="hidden sm:inline">•</span>
+                <button id="open-legal-btn" type="button" class="underline decoration-wood-400/40 hover:text-amber-300 hover:decoration-amber-300 transition-colors cursor-pointer">
+                    Mentions légales
+                </button>
             </div>
         </div>
     </footer>
 
-    <!-- FULLSCREEN LIGHTBOX MODAL FOR REAL PHOTOS -->
+    
+    <!-- BOUTON FLOTTANT WHATSAPP -->
+    <a id="floating-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer"
+       class="fixed bottom-5 right-5 z-[150] group flex items-center gap-2.5 pl-4 pr-4 py-3 rounded-full bg-[#25D366] hover:bg-[#20bd5a] text-wood-950 font-bold text-sm shadow-[0_10px_30px_rgba(37,211,102,0.45)] hover:scale-105 transition-all"
+       aria-label="Contacter sur WhatsApp">
+        <i class="fa-brands fa-whatsapp text-2xl"></i>
+        <span class="hidden sm:inline">WhatsApp</span>
+    </a>
+
+    <!-- FULLSCREEN LIGHTBOX MODAL WITH VARIANTS & MULTI-PHOTO SUPPORT -->
     <div id="lightbox" class="fixed inset-0 z-[200] bg-black/90 backdrop-blur-xl hidden items-center justify-center p-4">
-        <button id="lightbox-close" class="absolute top-6 right-6 w-12 h-12 rounded-full bg-wood-800/80 text-wood-100 hover:bg-wood-500 hover:text-wood-950 flex items-center justify-center text-xl transition-all">
+        <button id="lightbox-close" class="absolute top-5 right-5 z-20 w-12 h-12 rounded-full bg-wood-800/90 text-wood-100 hover:bg-wood-500 hover:text-wood-950 flex items-center justify-center text-xl transition-all" aria-label="Fermer">
             <i class="fa-solid fa-xmark"></i>
         </button>
 
-        <div class="max-w-4xl w-full bg-wood-900 border border-wood-300/25 rounded-3xl overflow-hidden shadow-2xl grid md:grid-cols-12">
-            <div class="md:col-span-7 bg-black flex items-center justify-center max-h-[75vh]">
-                <img id="lightbox-img" src="" alt="" class="w-full h-full object-contain max-h-[70vh]">
+        <!-- Previous / Next Product Controls -->
+        <button id="lightbox-prev" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-wood-900/90 border border-wood-300/25 text-wood-100 hover:bg-wood-500 hover:text-wood-950 flex items-center justify-center transition-all" aria-label="Produit précédent">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="lightbox-next" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-wood-900/90 border border-wood-300/25 text-wood-100 hover:bg-wood-500 hover:text-wood-950 flex items-center justify-center transition-all" aria-label="Produit suivant">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <div class="max-w-5xl w-full max-h-[90vh] bg-wood-900 border border-wood-300/25 rounded-3xl overflow-hidden shadow-2xl grid md:grid-cols-12">
+            <!-- Left: Main Image + Thumbnails Strip -->
+            <div class="md:col-span-7 bg-black flex flex-col justify-between">
+                <div class="relative flex-1 flex items-center justify-center min-h-[280px] max-h-[60vh] overflow-hidden">
+                    <img id="lightbox-img" src="" alt="" class="w-full h-full object-contain max-h-[60vh]">
+                    <span id="lightbox-variant-pill" class="hidden absolute bottom-3 left-3 px-3 py-1 rounded-full text-xs font-semibold bg-wood-950/85 backdrop-blur-md text-amber-300 border border-amber-400/40"></span>
+                </div>
+                <!-- Thumbnails bar for multi-photo / variant products -->
+                <div id="lightbox-thumbs" class="hidden px-4 py-3 bg-wood-950/90 border-t border-wood-300/15 flex items-center gap-2.5 overflow-x-auto">
+                    <!-- Populated via JS -->
+                </div>
             </div>
-            <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
+
+            <!-- Right: Details & Variant Buttons -->
+            <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between overflow-y-auto max-h-[90vh]">
                 <div>
-                    <span id="lightbox-cat" class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Création Artisanale</span>
+                    <div class="flex items-center justify-between gap-2">
+                        <span id="lightbox-cat" class="text-xs uppercase tracking-widest text-amber-400 font-semibold">Produit Artisanal</span>
+                        <span id="lightbox-counter" class="text-xs text-wood-400"></span>
+                    </div>
                     <h3 id="lightbox-title" class="font-serif text-3xl font-bold text-wood-50 mt-1 mb-3"></h3>
-                    <p id="lightbox-desc" class="text-wood-200/85 text-sm leading-relaxed mb-6"></p>
+                    <p id="lightbox-desc" class="text-wood-200/85 text-sm leading-relaxed mb-5"></p>
+
+                    <!-- Variant Selector Buttons (for products with named variants) -->
+                    <div id="lightbox-variants-box" class="hidden mb-5">
+                        <span class="block text-[11px] uppercase tracking-wider text-wood-300/80 font-semibold mb-2">Variantes / Vues disponibles</span>
+                        <div id="lightbox-variants-list" class="flex flex-wrap gap-2"></div>
+                    </div>
+
                     <div class="p-4 rounded-2xl bg-wood-950/70 border border-wood-300/15 space-y-2 text-xs text-wood-300">
                         <div class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> <span>Personnalisation du prénom ou texte incluse</span></div>
                         <div class="flex items-center gap-2"><i class="fa-solid fa-check text-amber-400"></i> <span>Fabrication artisanale par Mamie aux mains d'argent</span></div>
                     </div>
                 </div>
 
-                <div class="pt-6 space-y-3">
+                <div class="pt-6 space-y-2.5">
+                    <a id="lightbox-whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer"
+                       class="w-full py-3.5 px-5 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-wood-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg hover:scale-[1.02] transition-all">
+                        <i class="fa-brands fa-whatsapp text-lg"></i>
+                        <span>Commander ce produit sur WhatsApp</span>
+                    </a>
                     <a href="https://www.facebook.com/profile.php?id=61582478623297" target="_blank" rel="noopener noreferrer"
-                       class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-wood-500 to-amber-400 text-wood-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg hover:scale-[1.02] transition-transform">
+                       class="w-full py-3 px-5 rounded-xl bg-gradient-to-r from-wood-500 to-amber-400 text-wood-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg hover:scale-[1.02] transition-transform">
                         <i class="fa-brands fa-facebook-messenger"></i>
-                        <span>Commander ce modèle sur Facebook</span>
+                        <span>Commander sur Facebook</span>
                     </a>
-                    <a href="https://www.instagram.com/mamie_aux_mains_d_argent" target="_blank" rel="noopener noreferrer"
-                       class="w-full py-3 px-5 rounded-xl bg-wood-800 hover:bg-wood-700 text-wood-100 font-semibold text-sm flex items-center justify-center gap-2 transition-colors">
-                        <i class="fa-brands fa-instagram"></i>
-                        <span>Demander sur Instagram</span>
-                    </a>
+                    <div class="grid grid-cols-2 gap-2.5">
+                        <a href="https://www.instagram.com/mamie_aux_mains_d_argent" target="_blank" rel="noopener noreferrer"
+                           class="py-2.5 px-3 rounded-xl bg-wood-800 hover:bg-wood-700 text-wood-100 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors">
+                            <i class="fa-brands fa-instagram"></i>
+                            <span>Instagram</span>
+                        </a>
+                        <button id="lightbox-share-btn" type="button"
+                                class="py-2.5 px-3 rounded-xl bg-wood-800/90 hover:bg-wood-700 border border-wood-300/25 text-amber-300 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+                            <i class="fa-solid fa-share-nodes"></i>
+                            <span id="lightbox-share-label">Partager ce produit</span>
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- JAVASCRIPT: REAL ITEMS DATA, 3D TILT, LIGHTBOX, SIMULATOR & PARTICLES -->
-    <script>
-        const BASE_URL = "https://raspy-hall-6b8b.jo6669992.workers.dev/";
+    <!-- MENTIONS LÉGALES MODAL -->
+    <div id="legal-modal" class="fixed inset-0 z-[210] bg-black/85 backdrop-blur-xl hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+        <div class="max-w-3xl w-full max-h-[85vh] bg-wood-900 border border-wood-300/25 rounded-3xl shadow-2xl flex flex-col overflow-hidden">
+            <!-- Modal Header -->
+            <div class="px-6 sm:px-8 py-5 bg-wood-950/80 border-b border-wood-300/15 flex items-center justify-between">
+                <div>
+                    <span class="text-[11px] uppercase tracking-[0.25em] text-amber-400 font-semibold block">Informations réglementaires</span>
+                    <h2 id="legal-modal-title" class="font-serif text-2xl sm:text-3xl font-bold text-wood-50">Mentions Légales</h2>
+                </div>
+                <button id="close-legal-btn" type="button" class="w-10 h-10 rounded-full bg-wood-800/80 text-wood-200 hover:bg-wood-500 hover:text-wood-950 flex items-center justify-center transition-all" aria-label="Fermer les mentions légales">
+                    <i class="fa-solid fa-xmark text-lg"></i>
+                </button>
+            </div>
 
-        // Exact 12 Real Creations from https://raspy-hall-6b8b.jo6669992.workers.dev/
+            <!-- Modal Scrollable Content -->
+            <div class="p-6 sm:p-8 overflow-y-auto space-y-6 text-sm text-wood-200/85 leading-relaxed text-left">
+                <p class="text-xs text-wood-300/70 italic">
+                    Conformément aux dispositions des articles 6-III et 19 de la loi n° 2004-575 du 21 juin 2004 pour la Confiance dans l'Économie Numérique (LCEN), il est porté à la connaissance des utilisateurs du site les présentes mentions légales.
+                </p>
+
+                <div class="space-y-2">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">1. Éditeur du site</h3>
+                    <div class="p-4 rounded-2xl bg-wood-950/60 border border-wood-300/15 space-y-1 text-wood-200/90">
+                        <p><strong>Nom de l'atelier / Enseigne :</strong> Mamie aux mains d'argent</p>
+                        <p><strong>Responsable de la publication :</strong> [Nom et Prénom à compléter]</p>
+                        <p><strong>Statut juridique :</strong> [Auto-entrepreneur / Micro-entreprise / Particulier à compléter]</p>
+                        <p><strong>Numéro SIRET :</strong> [Numéro SIRET à compléter si applicable]</p>
+                        <p><strong>Adresse :</strong> [Adresse ou Ville, Code postal, France à compléter]</p>
+                        <p><strong>Contact :</strong> [Adresse e-mail à compléter] ou via les pages officielles Facebook et Instagram.</p>
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">2. Hébergement</h3>
+                    <p>
+                        Le présent site est hébergé par <strong>Cloudflare, Inc.</strong> (Cloudflare Pages), 101 Townsend St, San Francisco, CA 94107, États-Unis — Site web : <a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer" class="text-amber-300 underline hover:text-amber-200">www.cloudflare.com</a>.
+                    </p>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">3. Propriété intellectuelle</h3>
+                    <p>
+                        L'ensemble des contenus présents sur ce site (logo, photographies des créations artisanales, textes, graphismes et mise en page) est la propriété exclusive de <strong>Mamie aux mains d'argent</strong>, sauf mention contraire. Toute reproduction, représentation, modification ou diffusion, totale ou partielle, sans autorisation préalable écrite est interdite et constitue une contrefaçon sanctionnée par le Code de la propriété intellectuelle.
+                    </p>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">4. Données personnelles & Cookies</h3>
+                    <p>
+                        Ce site vitrine ne collecte aucune donnée personnelle via formulaire et ne dépose aucun cookie publicitaire ou de suivi. Les échanges et demandes de commandes s'effectuent directement sur les plateformes tierces <strong>Facebook</strong> et <strong>Instagram</strong>, soumises à leurs propres politiques de confidentialité. Conformément au RGPD, vous disposez d'un droit d'accès, de rectification et de suppression des données vous concernant en nous contactant directement.
+                    </p>
+                </div>
+
+                <div class="space-y-2">
+                    <h3 class="font-serif text-xl font-bold text-amber-300">5. Responsabilité</h3>
+                    <p>
+                        Les photographies présentées dans la galerie illustrent des créations artisanales réalisées à la main et au laser. De légères variations de teinte, de veinage du bois ou de finition peuvent exister d'une pièce à l'autre, ce qui fait le caractère unique de chaque réalisation.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Modal Footer -->
+            <div class="px-6 sm:px-8 py-4 bg-wood-950/80 border-t border-wood-300/15 flex justify-end">
+                <button id="close-legal-btn-footer" type="button" class="px-6 py-2.5 rounded-full bg-gradient-to-r from-wood-500 to-wood-400 text-wood-950 font-bold text-sm hover:scale-105 transition-transform">
+                    Fermer
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- JAVASCRIPT: CATALOGUE PRODUITS, VARIANTES, 3D TILT, LIGHTBOX & PARTICLES -->
+    <script>
+        // CONFIGURATION WHATSAPP : Remplacez par votre numéro au format international (sans + ni espaces, ex: 33612345678)
+        const WHATSAPP_NUMBER = "33600000000";
+
+        function buildWhatsAppUrl(message) {
+            return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        }
+
+        // Initialisation des liens WhatsApp globaux
+        const defaultWaMsg = "Bonjour Mamie aux mains d'argent, je souhaite avoir des informations pour une création personnalisée.";
+        document.getElementById('floating-whatsapp-btn').href = buildWhatsAppUrl(defaultWaMsg);
+        document.getElementById('contact-whatsapp-link').href = buildWhatsAppUrl(defaultWaMsg);
+
+        const driveImg = (id, size = 1000) => `https://drive.google.com/thumbnail?id=${id}&sz=w${size}`;
+        const driveFallback = (id, size = 1000) => `https://lh3.googleusercontent.com/d/${id}=w${size}`;
+
+        // Catalogue produits synchronisé avec le dossier Google Drive (36 photos -> 23 produits)
         const realCreations = [
+            // --- MAGIE DE NOËL ---
             {
                 id: 1,
-                title: "Chaussettes de Noël Personnalisées",
-                desc: "Douceur et prénom brodé pour des fêtes inoubliables.",
-                img: BASE_URL + "IMAGES001.jpg",
-                category: "fetes",
-                badge: "Noël & Fêtes"
+                driveId: "1XC2QNkl5mrvE0HrEAPokQHVSbcAoqH2n",
+                title: "Le Plateau du Père Noël",
+                desc: "Plateau en bois gravé au laser pour les biscuits du Père Noël et les carottes des rennes.",
+                category: "noel",
+                badge: "Magie de Noël"
             },
             {
                 id: 2,
-                title: "Boîtes de Pâques Gravées",
-                desc: "Paniers en bois découpés au laser garnis de gourmandises.",
-                img: BASE_URL + "IMAGES002.jpg",
-                category: "fetes",
-                badge: "Découpe Laser"
+                driveId: "1FnmUR2AGYBd2QnJYg7hlOAzKmA-M5p76",
+                title: "Plateau de Réveillon « Pour toi Père Noël »",
+                desc: "Modèle gravé avec emplacements « Si tu as faim », « Si tu as soif » et « Pour les rennes ».",
+                category: "noel",
+                badge: "Magie de Noël"
             },
             {
                 id: 3,
-                title: "Mugs Festifs Renne",
-                desc: "Tasses personnalisées dorées pour vos chocolats chauds.",
-                img: BASE_URL + "IMAGES003.jpg",
-                category: "fetes",
+                driveId: "186I3i27Cxq9qsym2_Lq5Z2Bo8VdoiEd_",
+                title: "Porte-Billets & Vœux de Noël",
+                desc: "Supports en bois gravés « Un peu de magie de Noël pour réaliser tes envies ».",
+                category: "noel",
                 badge: "Idée Cadeau"
             },
             {
                 id: 4,
-                title: "Marque-page Renard",
-                desc: "Accessoire en bois gravé pour accompagner vos lectures.",
-                img: BASE_URL + "IMAGES005.jpg",
-                category: "cadeaux",
-                badge: "Bois Gravé"
+                driveId: "1QPyWZiiH8fd6VkTlH30kg_wfdlu_Ocq1",
+                title: "Compte à Rebours « Dodos avant Noël »",
+                desc: "Sapin en bois découpé au laser avec chiffres interchangeables pour patienter jusqu'à Noël.",
+                category: "noel",
+                badge: "Magie de Noël"
             },
             {
                 id: 5,
-                title: "Lampe LED Stade Toulousain",
-                desc: "Veilleuse en bois sculpté rétroéclairée LED.",
-                img: BASE_URL + "IMAGES006.jpg",
-                category: "luminaire",
-                badge: "Luminaire LED"
+                title: "Kit Sapin de Noël 3D à Peindre",
+                desc: "Sapin de Noël 3D en bois découpé au laser, livré en kit complet avec ses pots de peinture et ses pinceaux pour un moment créatif en famille.",
+                category: "noel",
+                badge: "Kit DIY Noël",
+                multiLabel: "5 photos",
+                variants: [
+                    { label: "Sapin monté (face)", driveId: "1tVlTpuftBOn12OZPTpP1Fr1gamoqRVOX" },
+                    { label: "Kit complet en sachet", driveId: "1u_Kq0MUl-uvWw0jDa28zjgZBLBoqBXhY" },
+                    { label: "Vue d'ensemble & peinture", driveId: "1-xJa6NTyNyIDw1tojvFvj2Etws3k9Sky" },
+                    { label: "Vue du dessus", driveId: "14mg05d7PlfoZiliEl-tL_4ihwOSPjt-n" },
+                    { label: "Détail des gravures", driveId: "16yOB1m_xfq2XCpcsAjnO3GMvhyD2OfYV" }
+                ]
             },
             {
                 id: 6,
-                title: "Lampe LED Olympique de Marseille",
-                desc: "Création lumineuse aux couleurs emblématiques du club.",
-                img: BASE_URL + "IMAGES007.jpg",
-                category: "luminaire",
-                badge: "Luminaire LED"
+                driveId: "1dJK3Dgqm-VEq5WcHk2WmyXMM_x3hvko4",
+                title: "Boules & Suspensions de Noël en Bois",
+                desc: "Collection de boules, étoiles et sapins finement ajourés au laser pour décorer votre sapin.",
+                category: "noel",
+                badge: "Découpe Laser"
             },
             {
                 id: 7,
-                title: "Rose \"Bonne Fête Mamie\"",
-                desc: "Un cadeau plein de tendresse gravé sur bois pailleté.",
-                img: BASE_URL + "IMAGES008.jpg",
-                category: "cadeaux",
-                badge: "Bois Pailleté"
+                driveId: "1_zZuD31OB0_pq8GW7JYaGScnWaJKVAyF",
+                title: "Décoration de Noël en Bois #1",
+                desc: "Cadeau festif unique découpé au laser pour surprendre vos proches.",
+                category: "noel",
+                badge: "Magie de Noël"
             },
             {
                 id: 8,
-                title: "Planche à Raclette Humoristique",
-                desc: "Gravure personnalisée sur bois pour vos repas d'hiver.",
-                img: BASE_URL + "IMAGES009.jpg",
-                category: "gourmand",
-                badge: "Gravure Bois"
+                driveId: "1hVx6gH1-EJMpYka1soDcTCM7qD8WGOPR",
+                title: "Décoration de Noël en Bois #2",
+                desc: "Travail minutieux sur bois pour décorer votre intérieur durant les fêtes.",
+                category: "noel",
+                badge: "Magie de Noël"
             },
             {
                 id: 9,
-                title: "Planche Apéro Gravée",
-                desc: "Accompagnement idéal pour vos moments de convivialité.",
-                img: BASE_URL + "IMAGES010.jpg",
-                category: "gourmand",
-                badge: "Convivialité"
+                driveId: "1D2mhdcMY0PIpD4sXJAnJu9eps124QB25",
+                title: "Décoration de Noël en Bois #3",
+                desc: "Pièce artisanale sur-mesure aux finitions chaleureuses.",
+                category: "noel",
+                badge: "Découpe Laser"
             },
             {
                 id: 10,
-                title: "Cache-Boîte à Mouchoirs",
-                desc: "Design élégant style radio rétro en bois habillé.",
-                img: BASE_URL + "IMAGES011.jpg",
-                category: "cadeaux",
-                badge: "Déco Rétro"
+                driveId: "1p09YMLRf8o7aVcKlyEpTWposjPGogA8p",
+                title: "Décoration de Noël en Bois #4",
+                desc: "Création originale de l'atelier Mamie aux mains d'argent.",
+                category: "noel",
+                badge: "Magie de Noël"
             },
             {
                 id: 11,
-                title: "Rose Décorative Pailletée",
-                desc: "Découpe fine sur tige personnalisée au prénom.",
-                img: BASE_URL + "IMAGES012.jpg",
-                category: "cadeaux",
+                driveId: "1K_woUHjs4FDxTlNJoWR0iYSrX4KCwL2E",
+                title: "Décoration de Noël en Bois #5",
+                desc: "Décoration en bois personnalisable pour des souvenirs inoubliables.",
+                category: "noel",
                 badge: "Sur-Mesure"
             },
+
+            // --- PLANCHES & APÉRO ---
             {
                 id: 12,
-                title: "Boules de Noël Personnalisées",
-                desc: "Décorations de sapin uniques avec prénoms.",
-                img: BASE_URL + "IMAGES013.jpg",
-                category: "fetes",
-                badge: "Sapin & Noël"
+                title: "Décapsuleur Mural en Bois Gravé",
+                desc: "Décapsuleur mural humoristique gravé au laser sur bois. Disponible avec panier récupérateur de capsules ou en version murale simple.",
+                category: "planches",
+                badge: "2 Variantes",
+                multiLabel: "2 variantes",
+                variants: [
+                    { label: "Avec panier récupérateur", driveId: "1K2IqeSpOQSWMErJrKA9NDcaHDqKUd6z4" },
+                    { label: "Modèle mural simple", driveId: "1EuxpsG9O0Gb4C9VpWAaqnz4VoZnv45NN" }
+                ]
+            },
+            {
+                id: 13,
+                title: "Planche Apéro « Il / Elle a un couteau ! »",
+                desc: "Planche en bois gravée au laser au design humoristique, disponible en deux variantes : « Il a un couteau ! » et « Elle a un couteau ! ».",
+                category: "planches",
+                badge: "2 Variantes",
+                multiLabel: "2 variantes",
+                variants: [
+                    { label: "Variante « Il »", driveId: "1YT7VP9WuiTH0IYEeVC_rH3yF2jPnCV-J" },
+                    { label: "Variante « Elle »", driveId: "1CLZy5jJirSfpBZPqQdTBS69jLhGc6Cl2" }
+                ]
+            },
+            {
+                id: 14,
+                title: "Planche Apéro « Ce n'est pas la Wifi, c'est l'Apéro »",
+                desc: "Planche conviviale gravée au laser, disponible en format plateau rectangulaire ou avec manche.",
+                category: "planches",
+                badge: "2 Variantes",
+                multiLabel: "2 variantes",
+                variants: [
+                    { label: "Format rectangulaire", driveId: "1LgWElKbuR4PjjPbCC0wy7r4KiWsp9mxk" },
+                    { label: "Format avec manche", driveId: "1i0jv0Pv_0KG13i4nxR6C8W-onBubmw46" }
+                ]
+            },
+            {
+                id: 15,
+                title: "Planche Apéro « Quel que soit le problème, l'Apéro est la solution »",
+                desc: "Planche humoristique gravée au laser sur bois, disponible en format plateau rectangulaire ou avec manche.",
+                category: "planches",
+                badge: "2 Variantes",
+                multiLabel: "2 variantes",
+                variants: [
+                    { label: "Format rectangulaire", driveId: "1oG8gCitoua1F79ge-okrkhwf0ACm0U5L" },
+                    { label: "Format avec manche", driveId: "16TKmpmERSK6DHCZjoqkKtADEkKvRmQQC" }
+                ]
+            },
+            {
+                id: 16,
+                driveId: "1eQS1F7TCIv0kEuyV2OG3M-5lZX5IJBAa",
+                title: "Plateau de Raclette & Charcuterie",
+                desc: "Grande planche en bois gravée sur le thème raclette, fromage fondu et convivialité.",
+                category: "planches",
+                badge: "Gravure Bois"
+            },
+            {
+                id: 17,
+                driveId: "1I4xomtzGv1nw4-D7BfESDgCBj7VORfui",
+                title: "Planche Apéro « C'est l'heure de l'Apéro ! »",
+                desc: "Planche en bois avec manche gravée au laser pour partager vos meilleurs moments conviviaux.",
+                category: "planches",
+                badge: "Gravure Bois"
+            },
+            {
+                id: 18,
+                driveId: "1AESNY9Vn3pWKgLYkzeqqEC87wBcTR8aa",
+                title: "Planche Apéro Gravée #1",
+                desc: "Création conviviale gravée avec soin pour faire plaisir à coup sûr.",
+                category: "planches",
+                badge: "Convivialité"
+            },
+            {
+                id: 19,
+                driveId: "1NHhrWcO7raeXa4M2CD8Vb7uRD0i54chw",
+                title: "Planche Apéro Gravée #2",
+                desc: "Modèle artisanal en bois gravé, idéal pour les amateurs de belles tables.",
+                category: "planches",
+                badge: "Sur-Mesure"
+            },
+
+            // --- CADEAUX & NAISSANCE ---
+            {
+                id: 20,
+                title: "Peluche Lapin de Naissance Personnalisée",
+                desc: "Doudou lapin tout doux brodé sur-mesure avec le prénom, la date de naissance, le poids et la taille de bébé. Deux coloris disponibles.",
+                category: "atelier",
+                badge: "Naissance • 2 Coloris",
+                multiLabel: "2 variantes",
+                variants: [
+                    { label: "Lapin Vert Menthe", driveId: "1fRU4Ee_SZ_RvdeN3_-nsx4axu8Ik0qNG" },
+                    { label: "Lapin Taupe / Rose", driveId: "1akdC5KGEhmbQh0NQkxTpOcYUy8ZH1x9j" }
+                ]
+            },
+            {
+                id: 21,
+                title: "Marque-Pages en Bois Découpé au Laser",
+                desc: "Collection de marque-pages finement ajourés en bois (motifs animaux et nature : loup, cerf, paon, lion, girafe, chat...).",
+                category: "atelier",
+                badge: "Découpe Laser",
+                multiLabel: "2 photos",
+                variants: [
+                    { label: "Collection complète (vue 1)", driveId: "1bN4XfdB1wellOCe7YGhEDu2UV3wzJ-Ch" },
+                    { label: "Collection avec pompon (vue 2)", driveId: "1cDr0_KW20SBW-LdkSRIeDGA9pI4aMnD7" }
+                ]
+            },
+            {
+                id: 22,
+                driveId: "1dl19n6SYgi4KlB0pArH7-J0zJcHDObm8",
+                title: "Silhouette Chien & Chat en Bois sur Socle",
+                desc: "Décoration minimaliste découpée au laser représentant un chien et un chat réunis autour d'un cœur.",
+                category: "atelier",
+                badge: "Déco Bois"
+            },
+            {
+                id: 23,
+                driveId: "1opXd_wmBSKbr7iwPljGvkq300iARGoYP",
+                title: "Objet Personnalisé en Bois #1",
+                desc: "Objet artisanal personnalisé réalisé avec passion dans notre atelier.",
+                category: "atelier",
+                badge: "Fait Main"
+            },
+            {
+                id: 24,
+                driveId: "14tvvXJhlgk2571bC2lXz9kNmFx6hAh7t",
+                title: "Objet Personnalisé en Bois #2",
+                desc: "Cadeau original personnalisable au prénom ou au message de votre choix.",
+                category: "atelier",
+                badge: "Idée Cadeau"
+            },
+            {
+                id: 25,
+                driveId: "1RAeuqRbVmmrsKx0qRYh_lfxKJL7BCT01",
+                title: "Objet Personnalisé en Bois #3",
+                desc: "Réalisation artisanale chaleureuse et originale.",
+                category: "atelier",
+                badge: "Fait Main"
+            },
+            {
+                id: 26,
+                driveId: "1eHiRVy7s1Z9YQrb0ngI9xsmQxflUSu2C",
+                title: "Objet Personnalisé en Bois #4",
+                desc: "Création personnalisée alliant savoir-faire et finesse.",
+                category: "atelier",
+                badge: "Découpe Laser"
             }
         ];
 
+        function getPrimaryDriveId(item) {
+            if (item.variants && item.variants.length > 0) {
+                return item.variants[0].driveId;
+            }
+            return item.driveId;
+        }
+
         const galleryGrid = document.getElementById('gallery-grid');
+        let currentFilteredItems = [...realCreations];
+        let currentLightboxIndex = 0;
+        let currentVariantIndex = 0;
+
+        // Mise à jour dynamique des compteurs
+        function updateCounts() {
+            const counts = {
+                all: realCreations.length,
+                noel: realCreations.filter(i => i.category === 'noel').length,
+                planches: realCreations.filter(i => i.category === 'planches').length,
+                atelier: realCreations.filter(i => i.category === 'atelier').length
+            };
+            Object.entries(counts).forEach(([key, val]) => {
+                const el = document.querySelector(`[data-count="${key}"]`);
+                if (el) el.textContent = val;
+            });
+            const navBadge = document.getElementById('nav-count-badge');
+            if (navBadge) navBadge.textContent = `${counts.all} Produits`;
+        }
+        updateCounts();
 
         function renderGallery(filter = 'all') {
             galleryGrid.innerHTML = '';
-            const items = filter === 'all' ? realCreations : realCreations.filter(item => item.category === filter);
+            currentFilteredItems = filter === 'all'
+                ? [...realCreations]
+                : realCreations.filter(item => item.category === filter);
 
-            items.forEach((item, index) => {
+            currentFilteredItems.forEach((item, index) => {
                 const card = document.createElement('div');
                 card.className = 'craft-card group rounded-3xl bg-wood-900/90 border border-wood-300/20 overflow-hidden cursor-pointer flex flex-col justify-between';
-                card.style.animationDelay = `${index * 60}ms`;
+
+                const primaryId = getPrimaryDriveId(item);
+                const imgSrc = driveImg(primaryId, 800);
+                const imgFallback = driveFallback(primaryId, 800);
+                const hasMultiple = item.variants && item.variants.length > 1;
+
+                const multiBadgeHtml = hasMultiple
+                    ? `<span class="absolute top-3.5 right-3.5 px-2.5 py-1 rounded-full text-[11px] font-semibold bg-wood-950/85 backdrop-blur-md text-wood-100 border border-wood-300/30 flex items-center gap-1.5">
+                            <i class="fa-solid fa-images text-amber-400"></i>
+                            <span>${item.multiLabel || item.variants.length + ' vues'}</span>
+                       </span>`
+                    : '';
 
                 card.innerHTML = `
                     <div>
                         <div class="relative h-64 overflow-hidden bg-wood-950">
-                            <img src="${item.img}" alt="${item.title}" loading="lazy"
+                            <img src="${imgSrc}"
+                                 onerror="this.onerror=null;this.src='${imgFallback}'"
+                                 alt="${item.title}" loading="lazy"
                                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 ease-out">
                             <div class="absolute inset-0 bg-gradient-to-t from-wood-950 via-transparent to-transparent opacity-70"></div>
                             <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full text-[11px] font-semibold bg-wood-950/80 backdrop-blur-md text-amber-300 border border-amber-400/30">
                                 ${item.badge}
                             </span>
+                            ${multiBadgeHtml}
                             <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/40 backdrop-blur-[2px]">
                                 <span class="px-4 py-2 rounded-full bg-wood-400 text-wood-950 font-bold text-xs flex items-center gap-2 shadow-xl transform translate-y-2 group-hover:translate-y-0 transition-transform">
                                     <i class="fa-solid fa-magnifying-glass-plus"></i>
-                                    <span>Agrandir la photo</span>
+                                    <span>${hasMultiple ? 'Voir les variantes' : 'Agrandir la photo'}</span>
                                 </span>
                             </div>
                         </div>
@@ -888,7 +1116,7 @@
                 });
 
                 // Open Lightbox on Click
-                card.addEventListener('click', () => openLightbox(item));
+                card.addEventListener('click', () => openLightbox(index));
 
                 galleryGrid.appendChild(card);
             });
@@ -908,89 +1136,217 @@
             });
         });
 
-        // Lightbox Modal Logic
+        // Lightbox Modal Logic (with Multi-Photo & Variants support)
         const lightbox = document.getElementById('lightbox');
         const lightboxImg = document.getElementById('lightbox-img');
         const lightboxTitle = document.getElementById('lightbox-title');
         const lightboxDesc = document.getElementById('lightbox-desc');
         const lightboxCat = document.getElementById('lightbox-cat');
+        const lightboxCounter = document.getElementById('lightbox-counter');
+        const lightboxVariantPill = document.getElementById('lightbox-variant-pill');
+        const lightboxThumbs = document.getElementById('lightbox-thumbs');
+        const lightboxVariantsBox = document.getElementById('lightbox-variants-box');
+        const lightboxVariantsList = document.getElementById('lightbox-variants-list');
 
-        function openLightbox(item) {
-            lightboxImg.src = item.img;
+        function setLightboxImage(driveId, label = '') {
+            lightboxImg.onerror = () => {
+                lightboxImg.onerror = null;
+                lightboxImg.src = driveFallback(driveId, 1600);
+            };
+            lightboxImg.src = driveImg(driveId, 1600);
+            if (label) {
+                lightboxVariantPill.textContent = label;
+                lightboxVariantPill.classList.remove('hidden');
+            } else {
+                lightboxVariantPill.classList.add('hidden');
+            }
+        }
+
+        function selectVariant(item, vIdx) {
+            currentVariantIndex = vIdx;
+            const variant = item.variants[vIdx];
+            setLightboxImage(variant.driveId, variant.label);
+
+            // Update active thumbnail border
+            lightboxThumbs.querySelectorAll('button').forEach((btn, idx) => {
+                if (idx === vIdx) {
+                    btn.classList.add('ring-2', 'ring-amber-400', 'opacity-100');
+                    btn.classList.remove('opacity-60');
+                } else {
+                    btn.classList.remove('ring-2', 'ring-amber-400', 'opacity-100');
+                    btn.classList.add('opacity-60');
+                }
+            });
+
+            // Update active variant pill button
+            lightboxVariantsList.querySelectorAll('button').forEach((btn, idx) => {
+                if (idx === vIdx) {
+                    btn.className = 'px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-400 text-wood-950 shadow transition-all';
+                } else {
+                    btn.className = 'px-3 py-1.5 rounded-full text-xs font-medium bg-wood-800/80 text-wood-200 border border-wood-300/20 hover:border-amber-400/60 transition-all';
+                }
+            });
+        }
+
+        function showLightboxItem(index) {
+            if (!currentFilteredItems.length) return;
+            currentLightboxIndex = (index + currentFilteredItems.length) % currentFilteredItems.length;
+            currentVariantIndex = 0;
+            const item = currentFilteredItems[currentLightboxIndex];
+
             lightboxImg.alt = item.title;
             lightboxTitle.textContent = item.title;
             lightboxDesc.textContent = item.desc;
             lightboxCat.textContent = item.badge;
-            lightbox.classList.remove('hidden');
-            lightbox.classList.add('flex');
+            lightboxCounter.textContent = `${currentLightboxIndex + 1} / ${currentFilteredItems.length}`;
+
+            // Mise à jour du lien WhatsApp pré-rempli avec le produit affiché
+            const waBtn = document.getElementById('lightbox-whatsapp-btn');
+            if (waBtn) {
+                const productUrl = `${window.location.origin}${window.location.pathname}#produit-${item.id}`;
+                waBtn.href = buildWhatsAppUrl(`Bonjour Mamie aux mains d'argent, je suis intéressé(e) par le produit : "${item.title}" (${productUrl}).`);
+            }
+
+            lightboxThumbs.innerHTML = '';
+            lightboxVariantsList.innerHTML = '';
+
+            if (item.variants && item.variants.length > 1) {
+                lightboxThumbs.classList.remove('hidden');
+                lightboxVariantsBox.classList.remove('hidden');
+
+                item.variants.forEach((v, vIdx) => {
+                    // Thumbnail button
+                    const thumbBtn = document.createElement('button');
+                    thumbBtn.type = 'button';
+                    thumbBtn.className = 'shrink-0 w-16 h-16 rounded-xl overflow-hidden bg-wood-900 border border-wood-300/20 transition-all cursor-pointer';
+                    thumbBtn.title = v.label;
+                    thumbBtn.innerHTML = `<img src="${driveImg(v.driveId, 300)}" onerror="this.onerror=null;this.src='${driveFallback(v.driveId, 300)}'" alt="${v.label}" class="w-full h-full object-cover">`;
+                    thumbBtn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        selectVariant(item, vIdx);
+                    });
+                    lightboxThumbs.appendChild(thumbBtn);
+
+                    // Variant label pill button
+                    const pillBtn = document.createElement('button');
+                    pillBtn.type = 'button';
+                    pillBtn.textContent = v.label;
+                    pillBtn.addEventListener('click', (e) => {
+                        e.stopPropagation();
+                        selectVariant(item, vIdx);
+                    });
+                    lightboxVariantsList.appendChild(pillBtn);
+                });
+
+                selectVariant(item, 0);
+            } else {
+                lightboxThumbs.classList.add('hidden');
+                lightboxVariantsBox.classList.add('hidden');
+                setLightboxImage(getPrimaryDriveId(item), '');
+            }
         }
 
-        document.getElementById('lightbox-close').addEventListener('click', () => {
+        function openLightbox(index) {
+            showLightboxItem(index);
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
             lightbox.classList.add('hidden');
             lightbox.classList.remove('flex');
-        });
-        lightbox.addEventListener('click', (e) => {
-            if (e.target === lightbox) {
-                lightbox.classList.add('hidden');
-                lightbox.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('lightbox-close').addEventListener('click', closeLightbox);
+
+        // Bouton "Partager ce produit" (Web Share API sur mobile + copie du lien sur PC)
+        const shareBtn = document.getElementById('lightbox-share-btn');
+        const shareLabel = document.getElementById('lightbox-share-label');
+        shareBtn.addEventListener('click', async (e) => {
+            e.stopPropagation();
+            const item = currentFilteredItems[currentLightboxIndex];
+            if (!item) return;
+            const shareUrl = `${window.location.origin}${window.location.pathname}#produit-${item.id}`;
+            const shareData = {
+                title: `${item.title} — Mamie aux mains d'argent`,
+                text: `Regarde cette création artisanale : ${item.title}`,
+                url: shareUrl
+            };
+
+            if (navigator.share) {
+                try {
+                    await navigator.share(shareData);
+                    return;
+                } catch (err) {
+                    // Annulé par l'utilisateur
+                }
+            }
+
+            // Fallback : copie du lien dans le presse-papiers
+            try {
+                await navigator.clipboard.writeText(shareUrl);
+                shareLabel.textContent = "Lien copié !";
+                setTimeout(() => { shareLabel.textContent = "Partager ce produit"; }, 2200);
+            } catch (err) {
+                window.prompt("Copiez ce lien pour partager le produit :", shareUrl);
             }
         });
 
-        // Live Engraving & LED Simulator Logic
-        const simInput = document.getElementById('sim-input');
-        const simIcon = document.getElementById('sim-icon');
-        const previewText = document.getElementById('preview-text');
-        const previewIcon = document.getElementById('preview-icon');
-        const previewIconWrap = document.getElementById('preview-icon-wrap');
-        const previewSub = document.getElementById('preview-sub');
-        const previewBoard = document.getElementById('preview-board');
-        const modeWood = document.getElementById('mode-wood');
-        const modeLed = document.getElementById('mode-led');
-        const ledColorPicker = document.getElementById('led-color-picker');
-
-        simInput.addEventListener('input', (e) => {
-            previewText.textContent = e.target.value.trim() || "Votre Texte Ici";
+        // Ouverture automatique d'un produit partagé via le lien (#produit-ID)
+        function openProductFromHash() {
+            const match = window.location.hash.match(/^#produit-(\d+)$/);
+            if (!match) return;
+            const targetId = parseInt(match[1], 10);
+            const idx = currentFilteredItems.findIndex(p => p.id === targetId);
+            if (idx !== -1) {
+                openLightbox(idx);
+            }
+        }
+        window.addEventListener('load', openProductFromHash);
+        window.addEventListener('hashchange', openProductFromHash);
+        document.getElementById('lightbox-prev').addEventListener('click', (e) => {
+            e.stopPropagation();
+            showLightboxItem(currentLightboxIndex - 1);
+        });
+        document.getElementById('lightbox-next').addEventListener('click', (e) => {
+            e.stopPropagation();
+            showLightboxItem(currentLightboxIndex + 1);
+        });
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
         });
 
-        simIcon.addEventListener('change', (e) => {
-            previewIcon.className = `fa-solid ${e.target.value}`;
+        // Legal Modal Logic
+        const legalModal = document.getElementById('legal-modal');
+        function openLegalModal() {
+            legalModal.classList.remove('hidden');
+            legalModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeLegalModal() {
+            legalModal.classList.add('hidden');
+            legalModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.getElementById('open-legal-btn').addEventListener('click', openLegalModal);
+        document.getElementById('close-legal-btn').addEventListener('click', closeLegalModal);
+        document.getElementById('close-legal-btn-footer').addEventListener('click', closeLegalModal);
+        legalModal.addEventListener('click', (e) => {
+            if (e.target === legalModal) closeLegalModal();
         });
 
-        modeWood.addEventListener('click', () => {
-            previewBoard.classList.add('wood-plaque');
-            previewBoard.classList.remove('led-plaque');
-            previewText.classList.add('engraved-text');
-            previewText.classList.remove('led-engraved');
-            previewIconWrap.classList.add('engraved-text');
-            previewIconWrap.classList.remove('led-engraved');
-            previewSub.classList.add('engraved-text');
-            previewSub.classList.remove('led-engraved');
-            ledColorPicker.classList.add('opacity-40', 'pointer-events-none');
-            modeWood.className = "py-3 px-4 rounded-xl bg-wood-500 text-wood-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all";
-            modeLed.className = "py-3 px-4 rounded-xl bg-wood-800 text-wood-200 border border-wood-300/20 font-semibold text-sm flex items-center justify-center gap-2 hover:border-sky-400 transition-all";
-        });
-
-        modeLed.addEventListener('click', () => {
-            previewBoard.classList.remove('wood-plaque');
-            previewBoard.classList.add('led-plaque');
-            previewText.classList.remove('engraved-text');
-            previewText.classList.add('led-engraved');
-            previewIconWrap.classList.remove('engraved-text');
-            previewIconWrap.classList.add('led-engraved');
-            previewSub.classList.remove('engraved-text');
-            previewSub.classList.add('led-engraved');
-            ledColorPicker.classList.remove('opacity-40', 'pointer-events-none');
-            modeLed.className = "py-3 px-4 rounded-xl bg-sky-400 text-slate-950 font-bold text-sm flex items-center justify-center gap-2 shadow-lg transition-all";
-            modeWood.className = "py-3 px-4 rounded-xl bg-wood-800 text-wood-200 border border-wood-300/20 font-semibold text-sm flex items-center justify-center gap-2 transition-all";
-        });
-
-        document.querySelectorAll('.led-color-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const color = btn.getAttribute('data-led');
-                previewBoard.style.setProperty('--led-color', color);
-                document.querySelectorAll('.led-color-btn').forEach(b => b.classList.remove('ring-2', 'ring-white', 'scale-110'));
-                btn.classList.add('ring-2', 'ring-white', 'scale-110');
-            });
+        // Keyboard shortcuts (Escape, Left, Right)
+        document.addEventListener('keydown', (e) => {
+            if (!lightbox.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeLightbox();
+                if (e.key === 'ArrowLeft') showLightboxItem(currentLightboxIndex - 1);
+                if (e.key === 'ArrowRight') showLightboxItem(currentLightboxIndex + 1);
+            } else if (!legalModal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeLegalModal();
+            }
         });
 
         // Mobile Menu Toggle
@@ -1021,7 +1377,7 @@
         window.addEventListener('scroll', () => {
             const winScroll = document.documentElement.scrollTop;
             const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
+            const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
             document.getElementById('scroll-progress').style.width = scrolled + '%';
         });
 
@@ -1037,7 +1393,7 @@
             }, { duration: 180, fill: "forwards" });
         });
 
-        document.querySelectorAll('a, button, input, select').forEach(el => {
+        document.querySelectorAll('a, button').forEach(el => {
             el.addEventListener('mouseenter', () => cursorRing.classList.add('active'));
             el.addEventListener('mouseleave', () => cursorRing.classList.remove('active'));
         });
